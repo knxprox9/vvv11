@@ -563,8 +563,8 @@ const UiverseWrapper = styled.div`
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 20px;
-    height: 20px;
+    width: 14px;
+    height: 14px;
     border-radius: 50%;
     background: rgba(99, 102, 241, 0.02);
     box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.06);
@@ -584,8 +584,8 @@ const UiverseWrapper = styled.div`
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 20px;
-    height: 20px;
+    width: 14px;
+    height: 14px;
     border-radius: 50%;
     background: rgba(16, 185, 129, 0.02);
     box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.06);
@@ -605,8 +605,8 @@ const UiverseWrapper = styled.div`
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 20px;
-    height: 20px;
+    width: 14px;
+    height: 14px;
     border-radius: 50%;
     background: rgba(245, 158, 11, 0.02);
     box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.06);
