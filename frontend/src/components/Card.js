@@ -616,13 +616,13 @@ const UiverseWrapper = styled.div`
 
   @keyframes halo-pulse-blue {
     0%, 100% { 
-      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.06);
-      background: rgba(99, 102, 241, 0.02);
+      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.12);
+      background: rgba(99, 102, 241, 0.04);
       transform: translate(-50%, -50%) scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.08), 0 0 0 4px rgba(99, 102, 241, 0.03);
-      background: rgba(99, 102, 241, 0.03);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18), 0 0 0 6px rgba(99, 102, 241, 0.08);
+      background: rgba(99, 102, 241, 0.08);
       transform: translate(-50%, -50%) scale(1.15);
     }
   }
