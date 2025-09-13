@@ -553,52 +553,52 @@ const UiverseWrapper = styled.div`
 
   & .icon-categories {
     color: #6366f1;
-    filter: drop-shadow(0 0 8px rgba(99, 102, 241, 0.6));
+    filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.8));
     animation: pulse-glow-blue 1.5s ease-in-out infinite alternate;
   }
 
   & .icon-global {
     color: #10b981;
-    filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.6));
+    filter: drop-shadow(0 0 10px rgba(16, 185, 129, 0.8));
     animation: pulse-glow-green 1.5s ease-in-out infinite alternate;
   }
 
   & .icon-packages {
     color: #f59e0b;
-    filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.6));
+    filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.8));
     animation: pulse-glow-orange 1.5s ease-in-out infinite alternate;
   }
 
   @keyframes pulse-glow-blue {
     from { 
-      filter: drop-shadow(0 0 6px rgba(99, 102, 241, 0.4)) drop-shadow(0 0 12px rgba(99, 102, 241, 0.3));
+      filter: drop-shadow(0 0 8px rgba(99, 102, 241, 0.6)) drop-shadow(0 0 16px rgba(99, 102, 241, 0.4)) drop-shadow(0 0 24px rgba(99, 102, 241, 0.2));
       transform: scale(1);
     }
     to { 
-      filter: drop-shadow(0 0 12px rgba(99, 102, 241, 0.8)) drop-shadow(0 0 20px rgba(99, 102, 241, 0.5));
-      transform: scale(1.05);
+      filter: drop-shadow(0 0 16px rgba(99, 102, 241, 1)) drop-shadow(0 0 28px rgba(99, 102, 241, 0.7)) drop-shadow(0 0 40px rgba(99, 102, 241, 0.4));
+      transform: scale(1.08);
     }
   }
 
   @keyframes pulse-glow-green {
     from { 
-      filter: drop-shadow(0 0 6px rgba(16, 185, 129, 0.4)) drop-shadow(0 0 12px rgba(16, 185, 129, 0.3));
+      filter: drop-shadow(0 0 8px rgba(16, 185, 129, 0.6)) drop-shadow(0 0 16px rgba(16, 185, 129, 0.4)) drop-shadow(0 0 24px rgba(16, 185, 129, 0.2));
       transform: scale(1);
     }
     to { 
-      filter: drop-shadow(0 0 12px rgba(16, 185, 129, 0.8)) drop-shadow(0 0 20px rgba(16, 185, 129, 0.5));
-      transform: scale(1.05);
+      filter: drop-shadow(0 0 16px rgba(16, 185, 129, 1)) drop-shadow(0 0 28px rgba(16, 185, 129, 0.7)) drop-shadow(0 0 40px rgba(16, 185, 129, 0.4));
+      transform: scale(1.08);
     }
   }
 
   @keyframes pulse-glow-orange {
     from { 
-      filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.4)) drop-shadow(0 0 12px rgba(245, 158, 11, 0.3));
+      filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.6)) drop-shadow(0 0 16px rgba(245, 158, 11, 0.4)) drop-shadow(0 0 24px rgba(245, 158, 11, 0.2));
       transform: scale(1);
     }
     to { 
-      filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.8)) drop-shadow(0 0 20px rgba(245, 158, 11, 0.5));
-      transform: scale(1.05);
+      filter: drop-shadow(0 0 16px rgba(245, 158, 11, 1)) drop-shadow(0 0 28px rgba(245, 158, 11, 0.7)) drop-shadow(0 0 40px rgba(245, 158, 11, 0.4));
+      transform: scale(1.08);
     }
   }
 
