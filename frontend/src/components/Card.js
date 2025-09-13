@@ -480,7 +480,7 @@ const UiverseWrapper = styled.div`
 
   & .service-title {
     color: #374151;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 800;
     line-height: 1.3;
     margin-bottom: 2px;
