@@ -502,9 +502,9 @@ const UiverseWrapper = styled.div`
 
   & .service-item {
     color: #6b7280;
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 600;
-    line-height: 1.2;
+    line-height: 1.3;
     padding-right: 4px;
     display: flex;
     align-items: center;
