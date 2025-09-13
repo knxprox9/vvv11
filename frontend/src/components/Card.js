@@ -553,67 +553,67 @@ const UiverseWrapper = styled.div`
 
   & .icon-categories {
     color: #6366f1;
-    padding: 8px;
+    padding: 6px;
     border-radius: 50%;
-    background: rgba(99, 102, 241, 0.1);
-    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.3);
-    animation: halo-pulse-blue 2s ease-in-out infinite;
+    background: rgba(99, 102, 241, 0.03);
+    box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.1);
+    animation: halo-pulse-blue 3s ease-in-out infinite;
   }
 
   & .icon-global {
     color: #10b981;
-    padding: 8px;
+    padding: 6px;
     border-radius: 50%;
-    background: rgba(16, 185, 129, 0.1);
-    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
-    animation: halo-pulse-green 2s ease-in-out infinite;
+    background: rgba(16, 185, 129, 0.03);
+    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.1);
+    animation: halo-pulse-green 3s ease-in-out infinite;
   }
 
   & .icon-packages {
     color: #f59e0b;
-    padding: 8px;
+    padding: 6px;
     border-radius: 50%;
-    background: rgba(245, 158, 11, 0.1);
-    box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3);
-    animation: halo-pulse-orange 2s ease-in-out infinite;
+    background: rgba(245, 158, 11, 0.03);
+    box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.1);
+    animation: halo-pulse-orange 3s ease-in-out infinite;
   }
 
   @keyframes halo-pulse-blue {
     0%, 100% { 
-      box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.3);
-      background: rgba(99, 102, 241, 0.1);
+      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.1);
+      background: rgba(99, 102, 241, 0.03);
       transform: scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 8px rgba(99, 102, 241, 0.6), 0 0 0 14px rgba(99, 102, 241, 0.2);
-      background: rgba(99, 102, 241, 0.2);
-      transform: scale(1.1);
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15), 0 0 0 6px rgba(99, 102, 241, 0.05);
+      background: rgba(99, 102, 241, 0.05);
+      transform: scale(1.02);
     }
   }
 
   @keyframes halo-pulse-green {
     0%, 100% { 
-      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.3);
-      background: rgba(16, 185, 129, 0.1);
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.1);
+      background: rgba(16, 185, 129, 0.03);
       transform: scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 8px rgba(16, 185, 129, 0.6), 0 0 0 14px rgba(16, 185, 129, 0.2);
-      background: rgba(16, 185, 129, 0.2);
-      transform: scale(1.1);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15), 0 0 0 6px rgba(16, 185, 129, 0.05);
+      background: rgba(16, 185, 129, 0.05);
+      transform: scale(1.02);
     }
   }
 
   @keyframes halo-pulse-orange {
     0%, 100% { 
-      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3);
-      background: rgba(245, 158, 11, 0.1);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.1);
+      background: rgba(245, 158, 11, 0.03);
       transform: scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 8px rgba(245, 158, 11, 0.6), 0 0 0 14px rgba(245, 158, 11, 0.2);
-      background: rgba(245, 158, 11, 0.2);
-      transform: scale(1.1);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15), 0 0 0 6px rgba(245, 158, 11, 0.05);
+      background: rgba(245, 158, 11, 0.05);
+      transform: scale(1.02);
     }
   }
 
