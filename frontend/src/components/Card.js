@@ -491,12 +491,13 @@ const UiverseWrapper = styled.div`
 
   & .service-description {
     color: #6b7280;
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 600;
-    line-height: 1.3;
+    line-height: 1.4;
     padding-right: 0px;
     margin-left: 0px;
     word-spacing: -0.5px;
+    white-space: normal;
   }
 
   & .service-item {
