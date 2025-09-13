@@ -401,7 +401,7 @@ const UiverseWrapper = styled.div`
   & .img-container {
     display: grid;
     border-radius: .5rem 2rem;
-    height: 220px;
+    height: 250px;
     overflow: hidden;
   }
 
