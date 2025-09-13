@@ -504,10 +504,10 @@ const UiverseWrapper = styled.div`
     font-size: 9px;
     font-weight: 600;
     line-height: 1.2;
-    padding-right: 8px;
+    padding-right: 4px;
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 3px;
   }
 
   & .item-circle {
