@@ -495,7 +495,7 @@ const UiverseWrapper = styled.div`
     font-weight: 600;
     line-height: 1.3;
     padding-right: 0px;
-    margin-left: 2px;
+    margin-left: 0px;
     word-spacing: -0.5px;
   }
 
