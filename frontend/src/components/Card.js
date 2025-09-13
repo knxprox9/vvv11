@@ -553,67 +553,103 @@ const UiverseWrapper = styled.div`
 
   & .icon-categories {
     color: #6366f1;
-    padding: 6px;
+    position: relative;
+    z-index: 2;
+  }
+
+  & .icon-categories::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
-    background: rgba(99, 102, 241, 0.03);
-    box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.1);
-    animation: halo-pulse-blue 3s ease-in-out infinite;
+    background: rgba(99, 102, 241, 0.02);
+    box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.06);
+    animation: halo-pulse-blue 5s ease-in-out infinite;
+    z-index: -1;
   }
 
   & .icon-global {
     color: #10b981;
-    padding: 6px;
+    position: relative;
+    z-index: 2;
+  }
+
+  & .icon-global::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
-    background: rgba(16, 185, 129, 0.03);
-    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.1);
-    animation: halo-pulse-green 3s ease-in-out infinite;
+    background: rgba(16, 185, 129, 0.02);
+    box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.06);
+    animation: halo-pulse-green 5s ease-in-out infinite;
+    z-index: -1;
   }
 
   & .icon-packages {
     color: #f59e0b;
-    padding: 6px;
+    position: relative;
+    z-index: 2;
+  }
+
+  & .icon-packages::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
     border-radius: 50%;
-    background: rgba(245, 158, 11, 0.03);
-    box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.1);
-    animation: halo-pulse-orange 3s ease-in-out infinite;
+    background: rgba(245, 158, 11, 0.02);
+    box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.06);
+    animation: halo-pulse-orange 5s ease-in-out infinite;
+    z-index: -1;
   }
 
   @keyframes halo-pulse-blue {
     0%, 100% { 
-      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.1);
-      background: rgba(99, 102, 241, 0.03);
-      transform: scale(1);
+      box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.06);
+      background: rgba(99, 102, 241, 0.02);
+      transform: translate(-50%, -50%) scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15), 0 0 0 6px rgba(99, 102, 241, 0.05);
-      background: rgba(99, 102, 241, 0.05);
-      transform: scale(1.02);
+      box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.08), 0 0 0 4px rgba(99, 102, 241, 0.03);
+      background: rgba(99, 102, 241, 0.03);
+      transform: translate(-50%, -50%) scale(1.15);
     }
   }
 
   @keyframes halo-pulse-green {
     0%, 100% { 
-      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.1);
-      background: rgba(16, 185, 129, 0.03);
-      transform: scale(1);
+      box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.06);
+      background: rgba(16, 185, 129, 0.02);
+      transform: translate(-50%, -50%) scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15), 0 0 0 6px rgba(16, 185, 129, 0.05);
-      background: rgba(16, 185, 129, 0.05);
-      transform: scale(1.02);
+      box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.08), 0 0 0 4px rgba(16, 185, 129, 0.03);
+      background: rgba(16, 185, 129, 0.03);
+      transform: translate(-50%, -50%) scale(1.15);
     }
   }
 
   @keyframes halo-pulse-orange {
     0%, 100% { 
-      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.1);
-      background: rgba(245, 158, 11, 0.03);
-      transform: scale(1);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.06);
+      background: rgba(245, 158, 11, 0.02);
+      transform: translate(-50%, -50%) scale(1);
     }
     50% { 
-      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15), 0 0 0 6px rgba(245, 158, 11, 0.05);
-      background: rgba(245, 158, 11, 0.05);
-      transform: scale(1.02);
+      box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.08), 0 0 0 4px rgba(245, 158, 11, 0.03);
+      background: rgba(245, 158, 11, 0.03);
+      transform: translate(-50%, -50%) scale(1.15);
     }
   }
 
