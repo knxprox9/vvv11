@@ -461,9 +461,9 @@ const UiverseWrapper = styled.div`
   & .service-row {
     display: flex;
     align-items: flex-start;
-    gap: 2px;
+    gap: 1px;
     background: rgba(255, 255, 255, 0.9);
-    padding: 6px 8px;
+    padding: 6px 4px;
     border-radius: 6px;
     backdrop-filter: blur(4px);
     border: 1px solid rgba(255, 255, 255, 0.3);
